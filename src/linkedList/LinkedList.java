@@ -9,7 +9,7 @@ public class LinkedList<E> implements Liste<E> {
     private Node<E> tail;
     private int currentSize;
 
-    public LinkedList () {
+    public LinkedList() {
         head = tail = null;
         currentSize = 0;
     }
@@ -28,7 +28,7 @@ public class LinkedList<E> implements Liste<E> {
     public void addFirst(E obj) {
         Node<E> node = new Node<E>(obj);
         if (head == null) {
-            head = tail = node;
+            head = tail =node;
             currentSize++;
             return;
         }
@@ -46,7 +46,7 @@ public class LinkedList<E> implements Liste<E> {
             return;
         }
         tail.next  = node;
-        tail = node;
+        tail =node;
         currentSize ++;
     }
 
@@ -63,5 +63,19 @@ public class LinkedList<E> implements Liste<E> {
         return data;
     }
 
+    @Override
+    public E removeLast() throws EmptyListException {
+        if (head == null) throw  new EmptyListException();
+        if (head == tail) return removeFirst();
+        Node<E> current = head , prev =null;
+        while (current != tail) {
+            prev =current;
+            current = current.next;
+        }
+        tail = prev;
+        prev.next =null;
+        currentSize --;
+        return current.data;
+    }
 
 }
