@@ -7,4 +7,6 @@ public interface Liste<E> {
     void addLast (E obj);
     E removeFirst () throws EmptyListException;
     E removeLast () throws EmptyListException;
+    E remove (E object) throws EmptyListException;
+    boolean contains (E object);
 }
