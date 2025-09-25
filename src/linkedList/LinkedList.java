@@ -43,7 +43,7 @@
                 currentSize ++;
                 return;
             }
-            tail.next  = node;
+            tail.next = node;
             tail =node;
             currentSize ++;
         }
@@ -100,8 +100,7 @@
         @Override
         public boolean contains(E object) {
             Node<E> current = head;
-            if (object.compareTo(current.data) == 0) return true;
-            return false;
+            return object.compareTo(current.data) == 0;
         }
 
 
