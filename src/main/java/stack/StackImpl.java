@@ -1,4 +1,4 @@
-package StackDS;
+package stack;
 
 public class StackImpl<E> implements StackI<E>{
 

@@ -1,0 +1,26 @@
+.
+├── DS-JAVA.iml
+├── out
+│   └── production
+│       └── test
+│           ├── exceptions
+│           │   └── EmptyListException.class
+│           ├── linkedList
+│           │   ├── LinkedList$Node.class
+│           │   ├── LinkedList.class
+│           │   └── Liste.class
+│           └── main.java.Main.class
+├── src
+│   ├── exceptions
+│   │   └── EmptyListException.java
+│   ├── linkedList
+│   │   ├── DoublyLinkedList.java
+│   │   ├── LinkedList.java
+│   │   └── Liste.java
+│   ├── main.java.Main.java
+│   └── StackDS
+│       ├── StackI.java
+│       └── StackImpl.java
+└── tree.txt
+
+10 directories, 14 files

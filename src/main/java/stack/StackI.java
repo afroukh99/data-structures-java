@@ -1,4 +1,4 @@
-package StackDS;
+package stack;
 
 public interface StackI<E> {
     void push (E element) throws RuntimeException;
